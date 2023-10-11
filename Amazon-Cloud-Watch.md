@@ -19,3 +19,18 @@
 * Option to filter metrics to only stream a subset of them
 
 ![image](https://github.com/udaykumar129/AWS/assets/94217899/5f9eefd3-e2d1-4d5b-8b29-d2e40286bbc2)
+
+
+## Cloud watch logs
+
+* Log groups: arbitrary name, usually representing an application
+* Log stream: instances within application / log files / containers
+* Can define log expiration policies (never expire, 1 day to 10 years…)
+* CloudWatch Logs can send logs to:
+     1. Amazon S3 (exports)
+     1. Kinesis Data Streams
+     1. Kinesis Data Firehose
+     1. AWS Lambda
+     1. OpenSearch
+* Logs are encrypted by default
+* Can setup KMS-based encryption with your own keys
